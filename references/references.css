@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none !important;
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+}
+/* **** BASE COLOR **** */
+:root {
+  --main-color: #0b1e3a;
+  --second-color: #ea580c;
+  --thrid-color: #ff1a03;
+  --white-color: #ffffff;
+  --black-color: #222;
+  --bleu-color: #0b1e3a;
+  --bg-card-metier: #122947;
+}
+
+

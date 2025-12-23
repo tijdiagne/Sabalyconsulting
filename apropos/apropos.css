@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none !important;
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+}
+/* **** BASE COLOR **** */
+:root {
+  --main-color: #0b1e3a;
+  --second-color: #ea580c;
+  --thrid-color: #ff1a03;
+  --white-color: #ffffff;
+  --black-color: #222;
+  --bleu-color: #0b1e3a;
+  --bg-card-metier: #122947;
+}
+
+/* ================= BANNIÈRE ================= */
+#apropos {
+  background: var(--bleu-color);
+  position: relative;
+  margin: auto;
+}
+.content-apropos {
+  position: relative;
+  top: 8vh;
+  color: var(--white-color);
+  text-align: center;
+  padding-bottom: 80px;
+}
+.content-apropos h1{
+  color: var(--white-color);
+  font-size: 2.4rem;        
+  font-weight: 700;         
+  margin-bottom: 1rem;      
+  text-shadow: 0 0 15px #005A9C; 
+}
+.content-apropos p{
+  color: #cbd5e1;
+  margin-bottom: 50px;   
+  font-size: 1.2rem;   
+  
+}
+
+.infos .btn1{
+  background-color: #005A9C;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-right: 30px;
+  padding: 10px 20px;
+   
+}
+.infos .btn2{
+  color: #005A9C;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  border: 1px solid #005A9C;  
+  padding: 10px 10px;
+}
+.infos .btn1:hover{
+  color: var(--white-color);
+  background: #057cd1;
+  transition: background-color 0.2s ease-in-out;
+}
+.infos .btn2:hover{
+  color: var(--white-color);
+}

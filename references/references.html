@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="../public/logo/logo.png" type="image/x-icon" />
+
+    <link rel="stylesheet" href="references.css">
+    <link rel="stylesheet" href="../programmes.css">
+    <link rel="stylesheet" href="../services/services.css">
+    <link rel="stylesheet" href="../apropos/apropos.css"/>
+    <link rel="stylesheet" href="../main.css"/>
+
+    <title>Sabaly Consulting</title>
+
+  </head>
+  <body>
+    <!---Menus-->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"
+      id="navbar"
+    >
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="../index.html">
+          <img src="../public/logo/logo.png" alt="Sabaly Consulting logo" />
+        </a>
+
+        <!-- Bouton mobile -->
+        <button
+          class="navbar-toggler text-white"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Desktop -->
+        <div class="collapse navbar-collapse d-none d-lg-flex">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../apropos/apropos.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../services/services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../programmes/programmes.html">Programmes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="references.html">Références</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contactez" class="btn btn-outline-light px-3 py-1 btnContact">
+                Faire appel
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- OFFCANVAS MOBILE -->
+        <div
+          class="offcanvas offcanvas-end bg-white d-lg-none text-bg-white"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <button
+              type="button"
+              class="btn-close btn-close-dark"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <div class="offcanvas-body">
+            <ul class="navbar-nav gap-2">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Accueil</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../apropos/apropos.html">À propos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../services/services.html">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../programmes/programmes.html">Programmes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="references.html">Références</a>
+              </li>
+
+              <!-- Bouton -->
+              <li class="nav-item mt-3">
+                <a href="#contactez" class="btn btn-outline-light w-100 btnContact">
+                  Faire appel
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!---Banner-->
+    <section id="apropos" class="py-5">
+      <div class="grille">
+        <img src="../public/grilles/5.png" alt="" >
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="content-apropos">
+              <h1 class="display-5 fw-bold">
+                  Des interventions stratégiques au service de l’impact
+              </h1>
+              <p class="mb-0">Nous accompagnons institutions, ONG, PME et entrepreneurs à relever leurs défis organisationnels, financiers et digitaux à chaque étape clé de leur développement.</p>
+              <div class="infos">
+                <a href="#contactez" class="btn btn-primary btn1 mt-4">
+                    Nous Contactez
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="grilleligne">
+          <img src="../public/grilles/grillelignes.png" alt="" >
+        </div>
+    </section>
+
+     <!--References-->
+    <section class="services">
+      <div class="container py-5">
+
+        <div class="mb-5 text-center services-texte">
+          <h1 class="display-6 fw-bold text-black">Nos Références</h1>
+          <p class="text-gray-600 mx-auto">À la croisée des secteurs public, privé et à but non lucratif, nous apportons des solutions concrètes à fort impact.</p>
+        </div>
+
+        <div class="row g-4">
+          
+          <div class="col-12 col-md-6 col-lg-6">
+            <div class="content-services h-100">
+              <h4 class="content-title"><i class="fa-solid fa-building-columns"></i>
+              Secteur public & éducation</h4>
+              <ul class="listes">
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check pe-3"></i>
+                  <span>Assistance financière et technique , diagnostics organisationnels</li></span>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6">
+            <div class="content-services h-100">
+              <h4 class="content-title"><i class="fa-solid fa-microscope"></i>
+              Recherche & enseignement supérieur</h4>
+              <ul class="listes">
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check pe-3"></i>
+                  <span>Retraitement des états financiers (IFRS/SYSCOHADA).</span>
+                </li>
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check pe-3"></i>
+                  <span>Transformation du reporting financier .</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6">
+            <div class="content-services h-100">
+              <h4 class="content-title"><i class="fa-solid fa-building"></i>
+              Secteur privé</h4>
+              <ul class="listes">
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check pe-3"></i>
+                  <span>Due diligence pour une acquisition stratégique.</span>
+                </li>
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check pe-3"></i>
+                  <span>Diagnostic, restructuration, digitalisation, mise en place de processus.</span>
+                </li>
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check pe-3"></i>
+                  <span>Diagnostic, restructuration, digitalisation, mise en place de processus.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6">
+            <div class="content-services h-100">
+              <h4 class="content-title"><i class="fa-solid fa-handshake-angle"></i>
+              ONG & bailleurs</h4>
+              <ul class="listes">
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Manuel de procédures du projet E4Y.</span>
+                </li>
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Manuels, protocoles et conventions dans 15 pays CEDEAO (projet ONUFEMMES).</span>
+                </li>
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Rédaction de manuels de procédures.</span>
+                </li>
+                <li class="liste-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Appui à la structuration, digitalisation et mise en conformité de projets financés.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 text-center justify-center py-5">
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Nos interventions couvrent tout le cycle de vie des organisations : structuration,<br> transformation digitale, levée de fonds, gouvernance, reporting, capacités…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!--Adresse-->
+    <section id="contactez">
+      <div class="container mt-5">
+        <div class="row d-flex py-5">
+          <div class="col-lg-6 col-md-6 "> 
+            <div class="container-adresse ">
+              <div class="adresse-maps">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7718.031549546363!2d-17.468425!3d14.711699999999999!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec173a9e79b836d%3A0xea30338399dc42e2!2zw4lseXPDqWU!5e0!3m2!1sfr!2sus!4v1765984247841!5m2!1sfr!2sus"  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                <div class="adresse-texte p-2">
+                  <h6>Notre adresse</h6>
+                  <p>Immeuble Elysée, Cité Keur Gorgui, 4e étage<br>Dakar, Sénégal</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6"> 
+            <div class="forms-contactez">
+              <h2 class="title-contactez">Contactez-nous</h2>
+              <form action="#" class="pt-5">
+                <div class="mb-3 content-contactez">
+                  <label for="nom" class="form-label">Nom</label>
+                  <input type="text" id="nom">
+                </div>
+    
+                <div class="mb-3 content-contactez">
+                  <label for="email" class="form-label">email</label>
+                  <input type="email" id="email">
+                </div>
+    
+                <div class="mb-3 content-contactez">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea id="message" rows="3"></textarea>
+                </div>
+    
+                <div class="mb-3 btn-enoyer-contactez">
+                  <button type="submit" class="btn btn-primary mb-3">Envoyer le message</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+   
+    <!--Footer-->
+    <footer class="container-footer">
+      <div class="container-fluid">
+        <div class="row pb-5">
+          <div class="col-12 col-md-6 col-lg-3 mb-4 mb-sm-0">
+            <div class="content-footer">
+              <h2>Sabaly Consulting</h2>
+              <span class="footer-souligne-title"></span>
+              <p class="texte-description">Cabinet de conseil sénégalais engagé aux côtés des PMEs, startups et ONG pour construire des structures solides, efficaces et résilientes.</p>
+              <div class="communication"> 
+                <a href="https://www.facebook.com/people/Sabaly-Consulting/61579309882904/?mibextid=wwXIfr&rdid=Fp3xRV7av4Av6vZ7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FaF9wBWeo%2F%3Fmibextid%3DwwXIfr">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/company/sabaly-consulting/">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#">
+                  <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a href="https://www.instagram.com/sabaly_consulting/?igsh=eXQ0bDhya216bHJ1&utm_source=qr#">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="content-footer">
+              <h2>Nagivation</h2>
+              <span class="footer-souligne-title"></span>
+              <ul class="footer-navigation">
+                <li>
+                  <a href="../index.html">Accueil</a>
+                </li>
+  
+                <li>
+                  <a href="../apropos/apropos.html">A propos</a>
+                </li>
+  
+                <li>
+                  <a href="../services/services.html">Services</a>
+                </li>
+  
+                <li>
+                  <a href="../programmes/programmes.html">Programmes</a>
+                </li>
+  
+                <li>
+                  <a href="#">Nos Partenaires</a>
+                </li>
+                
+                <li>
+                  <a href="#contactez">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="content-footer">
+              <h2>Services</h2>
+              <span class="footer-souligne-title"></span>
+              <div class="footer-services-texte">
+                <p>Conseil stratégique</p>
+                <p>Accompagnement PME</p>
+                <p>Formation</p>
+                <p>Coaching</p>
+                <p>Management de projet</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3 mb-4 mb-sm-0">
+            <div class="content-footer">
+              <h2>Contact</h2>
+              <span class="footer-souligne-title"></span>
+              <ul class="footer-contact-adresse">
+                 <li class="footer-contact-services">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Immeuble Elysée, Cité Keur Gorgui, 4e étage
+                  Dakar, Sénégal</span>
+                </li>
+                <li class="footer-contact-services">
+                  <i class="fa-solid fa-phone-flip"></i>
+                  <span>+221 78 638 29 52</span>
+                </li>
+                <li class="footer-contact-services">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>info@sabalyconsulting.com</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-fin">
+          <p>© 2025 Sabaly Consulting. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>

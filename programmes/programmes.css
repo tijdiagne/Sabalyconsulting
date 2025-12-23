@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none !important;
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+}
+/* **** BASE COLOR **** */
+:root {
+  --main-color: #0b1e3a;
+  --second-color: #ea580c;
+  --thrid-color: #ff1a03;
+  --white-color: #ffffff;
+  --black-color: #222;
+  --bleu-color: #0b1e3a;
+  --bg-card-metier: #122947;
+}
+
+.content-programmes{
+    background-color: var(--white-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 20px 20px;
+    border-radius: 10px;  
+    border: 1px solid #e5e7eb;
+    opacity: 1;
+    transform: translateY(0);
+    transition: box-shadow 300ms ease, transform 300ms ease;
+    display: flex;
+    flex-direction: column;
+}
+.title-programmes{
+    font-size: 40px;      
+    font-weight: bold;       
+    margin-bottom: 0.5rem; 
+    color: var(--black-color)!important;       
+}
+
+.content-programmes h4{
+    color: #111827;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 1rem;    
+    line-height: 1.25;
+}
+.content-programmes:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+.liste-programmes{
+    margin-top: auto;
+}
+.liste-programmes ul li{
+    list-style-type: disc;
+    color: #374151; 
+    font-size: 0.875rem;
+    line-height: 2;
+}
